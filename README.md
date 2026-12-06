@@ -215,7 +215,8 @@ CALCULATE(
 - 174 employees are flagged as high retention risk, meaning they trip three or more of these warning signs: overtime, 4+ years without a promotion, low job satisfaction, a long commute, and poor work-life balance.
 
 - Average engagement is 2.73 out of 4, which is decent but not strong. Satisfaction is OK across the board rather than great.
-- The project assumes overtime is a major driver of people leaving, so the dashboard splits attrition by department and overtime to test that.
+
+- This project assumes overtime is a major driver of people leaving, so the dashboard splits attrition by department and overtime to test that.
 
 - Another focus is "underpaid top performers": people with high ratings who got small raises. These are the ones most worth keeping and easiest to lose.
 
