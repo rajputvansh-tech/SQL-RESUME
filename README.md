@@ -210,9 +210,20 @@ CALCULATE(
 ---
 
 ## Key Insights
-- (Write your own findings here, for example which department has the highest attrition)
-- (How much higher is attrition for employees who work overtime?)
-- (Which job roles have the most High Risk employees?)
+- Overall attrition sits at 16.12% across 1,470 employees, so roughly 1 in 6 people in this dataset left.
+
+- 174 employees are flagged as high retention risk, meaning they trip three or more of these warning signs: overtime, 4+ years without a promotion, low job satisfaction, a long commute, and poor work-life balance.
+
+- Average engagement is 2.73 out of 4, which is decent but not strong. Satisfaction is OK across the board rather than great.
+- The project assumes overtime is a major driver of people leaving, so the dashboard splits attrition by department and overtime to test that.
+
+- Another focus is "underpaid top performers": people with high ratings who got small raises. These are the ones most worth keeping and easiest to lose.
+
+- Time since last promotion is treated as a key risk signal, with 4+ years of being stuck counted as a warning.
+
+
+- The takeaways for HR: revisit overtime policies, create promotion paths for stalled employees, talk to the high-risk group directly, and reward strong performers fairly.
+
 
 ## Recommendations
 - Review overtime policies in departments with high attrition
